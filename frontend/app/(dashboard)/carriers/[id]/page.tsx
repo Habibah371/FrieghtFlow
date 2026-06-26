@@ -499,6 +499,7 @@ export default function CarrierProfilePage() {
             </div>
           )}
         </CardHeader>
+        {/* </CardHeader> */}
         <CardContent>
           <ReviewSection reviews={reviews} loading={reviewsLoading} />
         </CardContent>
